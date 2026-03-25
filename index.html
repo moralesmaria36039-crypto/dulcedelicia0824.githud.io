@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset= "UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo de Elementos HTML</title>
+  <link rel="stylesheet" href="Dulce Delicia.css">
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background-color:#FFE4E1;
+      margin:30px;
+    }
+
+    .caja{
+      background: #F5F0E1;
+      padding:20px;
+      margin-bottom:30px;
+      border-radius:10px;
+      box-shadow: 3px 6px rgba(0,0,0,0.1);
+    }
+
+    .nombre{
+      font-size:36px;
+      color:#1e3e72;
+      font-family: Georgia, serif;
+      text-align:center;
+    }
+
+    .eslogan{
+      font-size:20px;
+      color:#663399;
+      font-family: Georgia, serif;
+      text-align:center;
+    }
+
+    .mision{
+      font-size:18px;
+      color:#2a9d8f;
+      font-family: Verdana, sans-serif;
+    }
+
+    .vision{
+      font-size:18px;
+      color:#008080;
+      font-family: 'Courier New', monospace;
+    }
+
+    .objetivos{
+      font-size:17px;
+      color:#f4a261;
+      font-family: Tahoma, sans-serif;
+    }
+
+    /* Estilos para el grid y productos */
+    .grid-contenedor {
+      display: grid;
+      min-height: 100vh;
+      grid-template-rows: auto 1fr;
+      gap: 20px;
+      padding: 20px;
+      margin: 0;
+    }
+
+    .header {
+      background-color: #D2B48C;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      border-radius: 8px;
+    }
+
+    .contenedor {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      background-color: white;
+      border-radius: 8px;
+    }
+
+    .productos {
+      background-color: #f0f8ff;
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 400px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .productos img {
+      width: 100%;
+      flex: 1;
+      object-fit: cover;
+    }
+
+    .productos h3 {
+      text-align: center;
+      font-size: 18px;
+      color: #333;
+      margin: 15px 0 5px 0;
+    }
+
+    .productos .precio {
+      text-align: center;
+      font-size: 16px;
+      color: #6d4c41;
+      font-weight: bold;
+      margin: 0 0 20px 0;
+    }
+
+    .imagenes-contenedor {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+      margin: 20px 0;
+    }
+
+    .imagenes-contenedor img {
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    /* Estilos para audio y video */
+    .audio-section, .video-section {
+      background: #F5F0E1;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 3px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    audio, video {
+      margin-top: 15px;
+      max-width: 100%;
+    }
+  </style>
+</head>
+<body class="grid-contenedor">
+  <header class="header">EL TOQUE DULCE DE TU VIDA</header>
+
+  <main>
+    <div class="caja">
+      <h1 class="nombre">Dulce Delicia</h1>
+    </div>
+
+    <div class="caja">
+      <h2>Eslogan</h2>
+      <p class="eslogan"><strong>Donde cada bocado es un sueño convertido en momentos especiales</strong></p>
+    </div>
+
+    <div class="caja">
+      <h2>Misión</h2>
+      <p class="mision"><strong>Nuestra misión</strong> es elaborar productos de reposteria artesanal de alta calidad. Utilizando ingredientes frescos y tecnicas creativas, para ofrecer experiencias unicas de sabor.</p>
+    </div>
+
+    <div class="caja">
+      <h2>Visión</h2>
+      <p class="vision">
+        <i>Aspiramos</i> a convertirnos en una empresa reconocida por su calidad y servicio, atraves de la eficiencia, ser un simbolo que haga que quienes prueben nuestro sabores siempre deseen un pedacito mas.
+      </p>
+    </div>
+
+    <div class="caja">
+      <h2>Objetivos</h2>
+      <ul class="objetivos">
+        <li><strong>Mantener altos estandares de higiene </strong> y calidad en cada proceso</li>
+        <li><mark>Innovar</mark> constantemente en sabores, diseño y presentaciones.</li>
+        <li><em>Fidelizar a nuestros clientes mediante un servicio calido y</em> responsable.</li>
+        <li><small>Evocar dulzura en cada postre y</small> ser reconocidos.</li>
+      </ul>
+    </div>
+
+    <center> <p><h1>MENÚ</h1></P></center>
+    <div class="contenedor">
+      <!-- Producto 1 -->
+      <div class="productos">
+        <img src="imagen/Carlota.jpg" alt="Carlota">
+        <h3>Carlota</h3>
+        <p class="precio">$15 la rebanada</p>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="productos">
+        <img src="imagen/Queso napolitano.jpg" alt="Queso Napolitano">
+        <h3>Queso Napolitano</h3>
+        <p class="precio">$25 la rebanada</p>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="productos">
+        <img src="imagen/Chocoflan.jpg" alt="Chocoflan">
+        <h3>Chocoflan</h3>
+        <p class="precio">$20 la rebanada</p>
+      </div>
+
+      <!-- Producto 4 -->
+      <div class="productos">
+        <img src="imagen/Fresas con crema.jpg" alt="Fresas con crema">
+        <h3>Fresas con crema</h3>
+        <p class="precio">$12 El vaso</p>
+      </div>
+
+      <!-- Producto 5 -->
+      <div class="productos">
+        <img src="imagen/Pay de limon.jpg" alt="Pay de limón">
+        <h3>Pay de limón</h3>
+        <p class="precio">$18 la rebanada</p>
+      </div>
+
+      <!-- Producto 6 -->
+      <div class="productos">
+        <img src="imagen/Cheesecake.jpg" alt="Cheesecake">
+        <h3>Cheesecake</h3>
+        <p class="precio">$30 la rebanada</p>
+      </div>
+
+      </div>
+    </div>
+
+    <div class="caja">
+      <p><b>En Dulce Delicia, cada postre es mucho más que una mezcla de ingredientes: es amor, tradición y dedicación en cada preparación. Desde la clásica Carlota, con sus capas de galleta y crema que se deshacen en la boca, hasta el suave y cremoso Cheesecake, pasando por el inigualable Queso Napolitano, el refrescante Pay de Limón, el exquisito Chocoflan y las frescas Fresas con Crema cada uno tiene su propia personalidad y su propia historia.</b> </p>
+
+      <p> <i>Usamos ingredientes frescos y de la mejor calidad, porque creemos que el verdadero sabor nace de lo auténtico. Ya sea para endulzar un momento especial, compartir con la familia o simplemente darte un gusto merecido, nuestros postres están hechos para hacerte sonreír.</i>.</p>
+      <blockquote> "Los postres son susurros dulces del alma, donde el azucar teje sueños y cada bocado es un verso que abraza el corazón" </blockquote>
+    </div>
+
+    <div class="caja">
+      <h3> Opciones disponibles</h3>
+      <ul>
+        <li> Postres individuales</li>
+        <li> Para compartir</li> 
+        <li> Postre sin azucar</li>
+        <li> Postre Vegano</li>
+      </ul>
+    </div> 
+
+      <div class="caja">
+      <h3> Pasos para hacer tu pedido</h3>
+      <ol>
+        <li>Elige tu postre favorito</li>
+        <li>Contacta por whatsApp</li>
+        <li>Espera tu entrega o pasa a recogerlo</li>
+      </ol>
+    </div>
+
+    <!-- Sección de Audio -->
+    <div class="audio-section">
+      <h2>Sonido</h2>
+      <audio controls>
+        <source src="sonido/Dulce Delicia1.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </div>
+
+    <!-- Sección de Video -->
+    <div class="video-section">
+      <h2>Video</h2>
+      <video controls>
+        <source src="video/promo.mp4" type="video/mp4">
+        Tu navegador no soporta el elemento de video.
+      </video>
+    </div>
+<div class="caja" style="background-color: #fff3cd; border-color: #ffc107;">
+  <h2>🎉 Promoción Especial</h2>
+  <p>¡Lleva 2 postres y paga solo $30! Válido solo este fin de semana.</p>
+</div>
+<div class="caja">
+  <h2>Lo que dicen nuestros clientes</h2>
+  <p><em>"La Carlota es la mejor que he probado! 100% recomendada." - María</em></p>
+  <p><em>"El Cheesecake es increíble, se deshace en la boca." - Juan</em></p>
+</div>
+<div class="caja">
+  <h2>¿Quieres probarlos?</h2>
+  <a href="https://wa.me/tunumero" class="boton-pedido">Haz tu pedido por WhatsApp</a>
+</div>
+<div class="caja">
+  <h3>Síguenos en redes</h3>
+  <a href="https://instagram.com/tuusuario" target="_blank" style="margin: 0 10px;">
+    <img src="imagen/insta.png" alt="Instagram" style="width:40px;">
+  </a>
+  <a href="https://facebook.com/tuusuario" target="_blank" style="margin: 0 10px;">
+    <img src="imagen/facebook.jpg" alt="Facebook" style="width:40px;">
+  </a>
+</div>
+<div class="caja frase-chida">
+  <p>¿Sabes qué? Esta página es linda y tú también lo eres por visitarla 🥰</p>
+</div>
+  </main>
+</body>
+</html>

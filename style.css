@@ -1,0 +1,213 @@
+/* Aplicar box-sizing a todos los elementos */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: lavenderblush;
+    max-width: 1200px; /* Tamaño máximo del contenedor */
+    margin: auto; /* Márgenes automáticos para centrar */
+    font-family: Arial, sans-serif; /* Agregado para consistencia */
+}
+
+/* Contenedor principal con Grid */
+.grid-contenedor {
+    display: grid;
+    min-height: 100vh;
+    grid-template-rows: auto 1fr; /* Header ocupa espacio necesario, main ocupa el resto */
+    gap: 20px;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Header */
+.header {
+    background-color: #F4C2C2;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    border-radius: 8px;
+}
+
+/* Cajas generales */
+.caja {
+    background: #F9F2E7;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 3px 6px rgba(0,0,0,0.1);
+    
+}
+
+.nombre {
+    font-size: 36px;
+    color: #1e3e72;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+.eslogan {
+    font-size: 20px;
+    color: #663399;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+.mision {
+    font-size: 18px;
+    color: #2a9d8f;
+    font-family: Verdana, sans-serif;
+}
+
+.vision {
+    font-size: 18px;
+    color: #008080;
+    font-family: 'Courier New', monospace;
+}
+
+.objetivos {
+    font-size: 17px;
+    color: #f4a261;
+    font-family: Tahoma, sans-serif;
+}
+
+/* Contenedor de productos con Grid */
+.contenedor {
+    display: grid;
+    grid-gap: 1rem; /* Separación entre elementos */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsivo: se ajusta al ancho */
+    gap: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    margin-bottom: 30px; /* Agregado para separar de las siguientes secciones */
+  }
+
+/* Tarjeta de producto */
+.productos {
+    background-color: #f0f8ff;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 400px; /* Altura fija para todas las tarjetas */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    align-items: center;
+    justify-content: center;
+}
+
+/* Imagen del producto */
+.productos img {
+    width: 100%;
+    flex: 1; /* Ocupa el espacio superior */
+    object-fit: cover; /* Ajusta sin deformar */
+}
+
+/* Nombre del producto */
+.productos h3 {
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+    margin: 15px 0 5px 0;
+}
+
+/* Precio del producto */
+.productos .precio {
+    text-align: center;
+    font-size: 16px;
+    color: #6d4c41;
+    font-weight: bold;
+    margin: 0 0 20px 0;
+}
+
+/* Contenedor de imágenes de demostración */
+.imagenes-contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.imagenes-contenedor img {
+    width: 150px;
+    height: auto; /* Altura automática para mantener proporción */
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Estilos para audio y video */
+.audio-section, .video-section {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 3px 6px rgba(0,0,0,0.1);
+    text-align: center;
+  
+}
+
+audio, video {
+    margin-top: 15px;
+    max-width: 100%;
+}
+
+/* Media Queries para responsividad */
+@media (max-width:700px) {
+    .contenedor {
+        grid-template-columns: repeat(2, 1fr); /* 2 columnas en pantallas pequeñas */
+    }
+
+    .imagenes-contenedor {
+        grid-template-columns: repeat(2, 1fr); /* 2 columnas para imágenes */
+    }
+}
+
+@media (max-width:450px) {
+    .contenedor {
+        grid-template-columns: 1fr; /* 1 columna en pantallas muy pequeñas */
+    }
+
+    .imagenes-contenedor {
+        grid-template-columns: 1fr; /* 1 columna para imágenes */
+    }
+}
+
+.boton-pedido {
+  display: inline-block;
+  background-color: #663399;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+}
+.boton-pedido:hover {
+  background-color: #4b236b;
+}
+
+.productos img {
+  filter: sepia(20%) brightness(95%);
+  transition: filter 0.3s ease;
+}
+.productos:hover img {
+  filter: none; /* Imagen normal al pasar el mouse */
+}
+
+.frase-final {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff69b4; /* Rosa fuerte */
+  animation: rebote 1s infinite alternate;
+  font-style:italic;
+}
+
+@keyframes rebote {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
